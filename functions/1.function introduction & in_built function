@@ -1,0 +1,123 @@
+#function:
+#A function in Python is a block of code that performs a specific task and can be used many times in a program.
+
+#2nd definition:
+#function is a name given to a memory block (or) memory allocation where some particular instructions are stored,
+which are mean to perform some specifi task.
+
+#Why we use functions:
+# To avoid repeating code
+# To make code organized and readable
+# To divide a big program into smaller parts
+# To reuse the same logic many times
+
+#there are 2 types of functions in python
+
+    #1.in-built function
+    #2.user-defined function
+
+
+
+#1.in-built function:
+
+# already availible in python
+#in_built functions are that kind of function whose task is predefined by  developer
+#we cannot modify its original task
+
+# we can divide this in-built function in 2 types
+
+   # 1.utility function : it is a type of function. which we commonly work on all the data types.
+   # 2.functions on string,list,tuple,dictionary,set
+
+## 1.in-built() exampes:
+
+#capitalize():
+s="a for apple"
+print(s.capitalize())
+
+#count()
+#syntax of count : var.count(substring)
+
+s="a for apple"
+print(s.count("pp"))
+
+#endswith():
+# s="a for apple"
+# print(s.endswith("e"))
+
+#index():
+#syntax: var.index(substring)
+
+# s="a for apple"
+# print(s.index("a"))
+
+#find():
+#syntax: var.find(substring)
+
+# s="a for apple"
+# print(s.find("l"))
+
+#by using both find() and index() we can get index value
+
+#directry functions:
+#Function	Purpose
+#dir():	    Shows all functions & attributes available for a data type or object
+#dir(str):	Shows all string-related functions
+#dir(list):	Shows all list-related functions
+#dir(dict):	Shows all dictionary-related functions
+
+# print(dir(set))
+# print(dir(list))
+# print(dir(str))
+
+#discard():
+#discard function act like a remove function
+# s = {1, 2, 3}
+# s.discard(2)
+# print(s)
+#
+# a={11,22,33,44,55}
+# a.discard(44)
+# print(a)
+
+#clear(): clear all the value
+# a={11,22,33,44,55}
+# a.clear()
+# print(a)
+
+#union(),issubset(),issuperset(),isdisjoint(),symmetric_difference().
+
+#union():Combines elements from both sets (no duplicates).
+
+# A = {1, 2, 3, 4}
+# B = {3, 4, 5, 6}
+# print(A.union(B))
+
+#issubset():Checks whether all elements of one set are inside another.Returns True or False.
+# A = {1, 2, 3, 4}
+# B = {3, 4, 5, 6}
+# print(A.issubset(B))
+#
+# X = {1, 2}
+# Y = {1, 2, 3, 4}
+# print(X.issubset(Y))
+
+#issuperset():Checks whether a set contains all elements of another.
+
+# A = {1, 2, 3, 4}
+# B = {3, 4, 5, 6}
+# print(A.issuperset(B))
+
+#isdisjoint():Returns True if two sets have no common elements.
+
+# A = {1, 2, 3}
+# B = {4, 5, 6}
+# print(A.isdisjoint(B))
+
+#symmetric_difference():Returns elements that are in either of the sets but not in both.
+
+# A = {1, 2, 3, 4}
+# B = {3, 4, 5, 6}
+# print(A.symmetric_difference(B))
+
+
